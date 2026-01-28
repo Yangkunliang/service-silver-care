@@ -1,0 +1,14 @@
+com/silvercare/service/repository/BannerRepository.class
+com/silvercare/service/repository/QuickAccessRepository.class
+com/silvercare/service/entity/HotProduct.class
+com/silvercare/service/controller/ConfigController.class
+com/silvercare/service/repository/HotProductRepository.class
+com/silvercare/service/service/HotProductService.class
+com/silvercare/service/repository/CategoryProductRepository.class
+com/silvercare/service/service/CategoryProductService.class
+com/silvercare/service/service/QuickAccessService.class
+com/silvercare/service/ServiceSilverCareApplication.class
+com/silvercare/service/entity/QuickAccess.class
+com/silvercare/service/entity/CategoryProduct.class
+com/silvercare/service/entity/Banner.class
+com/silvercare/service/service/BannerService.class

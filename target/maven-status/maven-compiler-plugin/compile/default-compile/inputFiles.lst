@@ -1,0 +1,14 @@
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/entity/CategoryProduct.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/repository/CategoryProductRepository.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/entity/HotProduct.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/repository/BannerRepository.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/entity/QuickAccess.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/entity/Banner.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/service/BannerService.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/service/CategoryProductService.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/ServiceSilverCareApplication.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/controller/ConfigController.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/service/HotProductService.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/repository/HotProductRepository.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/repository/QuickAccessRepository.java
+/Users/yangkl/silver_care_projects/service-silver-care/src/main/java/com/silvercare/service/service/QuickAccessService.java
