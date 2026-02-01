@@ -10,6 +10,7 @@ import com.silvercare.service.service.HotProductService;
 import com.silvercare.service.service.CategoryProductService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
@@ -41,5 +42,10 @@ public class ConfigController {
     @GetMapping("/category-products")
     public List<CategoryProduct> getCategoryProducts() {
         return categoryProductService.getAllEnabledCategoryProducts();
+    }
+    
+    @GetMapping("/hot-product/{id}")
+    public HotProduct getHotProductById(@PathVariable Long id) {
+        return hotProductService.getHotProductById(id);
     }
 }

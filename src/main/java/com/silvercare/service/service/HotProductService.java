@@ -14,4 +14,8 @@ public class HotProductService {
     public List<HotProduct> getAllEnabledHotProducts() {
         return hotProductRepository.findByEnabledTrueOrderByOrderIndexAsc();
     }
+    
+    public HotProduct getHotProductById(Long id) {
+        return hotProductRepository.findById(id).orElse(null);
+    }
 }
